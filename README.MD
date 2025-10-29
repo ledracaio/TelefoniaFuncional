@@ -74,7 +74,7 @@ README.md # Documento explicativo e instruções
 ### 1. Clonar o Repositório
 
 ```bash
-git clone [https://github.com/ledracaio/TelefoniaPython.git](https://github.com/ledracaio/TelefoniaPython.git)
+git clone https://github.com/ledracaio/TelefoniaPython.git
 cd TelefoniaPython
 ```
 
