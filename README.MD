@@ -117,10 +117,10 @@ Saída esperada:
 ```ruby
 --- Resumo da Conta ---
 VOZ     Uso: 180       Franq: 100      Exced: 80        C.Exc: R$ 34.0  Roam: R$ 10.0   Total: R$ 44.0
-DADOS   Uso: 6          Franq: 5        Exced: 1         C.Exc: R$ 5.0   Roam: R$ 20.0   Total: R$ 25.0
+DADOS   Uso: 6          Franq: 5        Exced: 1         C.Exc: R$ 10.0   Roam: R$ 20.0   Total: R$ 30.0
 SMS     Uso: 60         Franq: 50       Exced: 10        C.Exc: R$ 2.0   Roam: R$ 0.0    Total: R$ 2.0
 ------------------------------
-TOTAL: R$ 71.0
+TOTAL: R$ 76.0
 ```
 
 ## 🧠 Aplicação de Programação Funcional
